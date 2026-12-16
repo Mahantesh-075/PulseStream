@@ -1,0 +1,4 @@
+confluent-kafka==2.6.1
+Faker==30.8.2
+python-dotenv==1.0.1
+
